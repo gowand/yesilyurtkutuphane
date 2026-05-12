@@ -1,0 +1,202 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "email": "yesilyurt@ktb.gov.tr",
+      "password": "123456",
+      "role": "LIBRARY_ADMIN",
+      "libraryId": "lib1"
+    },
+    {
+      "id": "u2",
+      "email": "serik@ktb.gov.tr",
+      "password": "123456",
+      "role": "LIBRARY_ADMIN",
+      "libraryId": "lib2"
+    },
+    {
+      "id": "u3",
+      "email": "admin@ktb.gov.tr",
+      "password": "123456",
+      "role": "SUPER_ADMIN",
+      "libraryId": null
+    }
+  ],
+  "libraries": [
+    {
+      "id": "lib1",
+      "slug": "yesilyurt",
+      "name": "Yeşilyurt İlçe Halk Kütüphanesi",
+      "city": "Adıyaman",
+      "district": "Merkez",
+      "approved": true,
+      "email": "yesilyurt@ktb.gov.tr",
+      "phone": "0416 000 00 00",
+      "address": "Yeşilyurt Mah. 2131 Sok. No: 5 Merkez / ADIYAMAN",
+      "short": "Etkinlikleri, arşivi ve zeka oyunlarıyla üreten kütüphane.",
+      "about": "Yeşilyurt Halk Kütüphanesi; çocuk, genç ve yetişkin kullanıcılarına okuma, araştırma, etkinlik ve sosyal öğrenme imkânları sunan çağdaş bir halk kütüphanesidir.",
+      "hours": "Pazartesi - Cumartesi: 09:00 - 18:00 / Pazar: Kapalı",
+      "score": 92,
+      "rank": "Lider",
+      "members": 8745,
+      "visitors": 45210,
+      "eventsCount": 312,
+      "archiveCount": 1250,
+      "gamesCount": 10,
+      "logo": "/uploads/1778588517086-turkiye-cumhuriyeti-kultur-ve-turizm-bakanligi-seeklogo.png",
+      "banner": "/uploads/1778588517090-87056f35-a508-4412-80f8-39112553867e.bmp",
+      "logoPosX": 50,
+      "logoPosY": 50,
+      "logoZoom": 1.15,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "social": {
+        "facebook": "/yesilyurtktb",
+        "instagram": "/yesilyurtktb",
+        "x": "/yesilyurtktb"
+      }
+    },
+    {
+      "id": "lib2",
+      "slug": "serik",
+      "name": "Serik Halk Kütüphanesi",
+      "city": "Antalya",
+      "district": "Serik",
+      "approved": true,
+      "email": "serik@ktb.gov.tr",
+      "phone": "0242 000 00 00",
+      "address": "Serik / ANTALYA",
+      "short": "Okuma kültürü ve çocuk etkinlikleriyle aktif kütüphane.",
+      "about": "Serik Halk Kütüphanesi kullanıcılarına modern hizmetler sunar.",
+      "hours": "09:00 - 18:00",
+      "score": 76,
+      "rank": "Üreten",
+      "members": 4210,
+      "visitors": 18840,
+      "eventsCount": 85,
+      "archiveCount": 430,
+      "gamesCount": 8,
+      "logo": "/img/default-logo.svg",
+      "banner": "/img/banner-library.svg",
+      "logoPosX": 50,
+      "logoPosY": 50,
+      "logoZoom": 1.15,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "social": {
+        "facebook": "#",
+        "instagram": "#",
+        "x": "#"
+      }
+    }
+  ],
+  "announcements": [
+    {
+      "id": "a1",
+      "libraryId": "lib1",
+      "title": "Mayıs ayı çocuk etkinlikleri başvuruları açıldı.",
+      "date": "2026-05-12",
+      "global": false
+    },
+    {
+      "id": "a2",
+      "libraryId": null,
+      "title": "Dijital Kütüphane Platformu demo sistemi yayında.",
+      "date": "2026-05-10",
+      "global": true
+    }
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "libraryId": "lib1",
+      "title": "Okuma Saati",
+      "category": "Çocuk",
+      "date": "2026-05-20",
+      "time": "15:00",
+      "place": "Çocuk Bölümü",
+      "minAge": 7,
+      "maxAge": 12,
+      "capacity": 20,
+      "poster": "📚",
+      "description": "Çocuklara yönelik okuma ve paylaşım etkinliği.",
+      "archive": false,
+      "applications": []
+    },
+    {
+      "id": "e2",
+      "libraryId": "lib1",
+      "title": "Zeka Oyunları Atölyesi",
+      "category": "Oyun",
+      "date": "2026-05-24",
+      "time": "15:00",
+      "place": "Çok Amaçlı Salon",
+      "minAge": 8,
+      "maxAge": 14,
+      "capacity": 16,
+      "poster": "🧩",
+      "description": "Akıl ve strateji oyunları atölyesi.",
+      "archive": false,
+      "applications": []
+    },
+    {
+      "id": "e3",
+      "libraryId": "lib1",
+      "title": "Masal Atölyesi",
+      "category": "Arşiv",
+      "date": "2026-04-10",
+      "time": "15:00",
+      "place": "Çocuk Bölümü",
+      "minAge": 5,
+      "maxAge": 10,
+      "capacity": 25,
+      "poster": "🎨",
+      "description": "Geçmiş masal etkinliği.",
+      "archive": true,
+      "photos": [
+        "📸",
+        "🖼️",
+        "🎭"
+      ]
+    }
+  ],
+  "games": [
+    {
+      "id": "g1",
+      "libraryId": "lib1",
+      "name": "Satranç",
+      "category": "Strateji",
+      "age": "7+",
+      "players": "2",
+      "pieces": "32",
+      "shelf": "ZO-01",
+      "available": true,
+      "how": "İki oyuncu sırayla hamle yapar."
+    },
+    {
+      "id": "g2",
+      "libraryId": "lib1",
+      "name": "Hedef 5",
+      "category": "Dikkat",
+      "age": "8+",
+      "players": "2",
+      "pieces": "48",
+      "shelf": "ZO-02",
+      "available": true,
+      "how": "Beş taşı hizalamaya çalış."
+    },
+    {
+      "id": "g3",
+      "libraryId": "lib1",
+      "name": "Cezalı Tower",
+      "category": "Denge",
+      "age": "6+",
+      "players": "2-6",
+      "pieces": "54",
+      "shelf": "ZO-03",
+      "available": false,
+      "how": "Kuleyi devirmeden parça çek."
+    }
+  ],
+  "surveys": []
+}
